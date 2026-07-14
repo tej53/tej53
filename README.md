@@ -29,23 +29,39 @@
 
 ## 🧑‍💻 About Me
 
-```yaml
-Name:          Yagnatejeswar Reddy
-Role:          Full Stack Developer
-University:    Lovely Professional University
-Location:      Punjab, India
+<table width="100%">
+<tr>
+<td width="140" valign="top"><b>👤 Name</b></td>
+<td>Yagnatejeswar Reddy</td>
+</tr>
+<tr>
+<td valign="top"><b>💼 Role</b></td>
+<td>Full Stack Developer</td>
+</tr>
+<tr>
+<td valign="top"><b>🎓 University</b></td>
+<td>Lovely Professional University</td>
+</tr>
+<tr>
+<td valign="top"><b>📍 Location</b></td>
+<td>Punjab, India</td>
+</tr>
+</table>
 
-Interests:
-  - Java Full Stack Development
-  - MERN Stack Development
-  - Artificial Intelligence
-  - System Design
+<br/>
 
-Currently Learning:
-  - Spring Boot
-  - Microservices
-  - Data Structures & Algorithms
-```
+**✨ Interests**
+
+![Java Full Stack](https://img.shields.io/badge/-Java%20Full%20Stack-2E7D32?style=flat-square)
+![MERN Stack](https://img.shields.io/badge/-MERN%20Stack-1565C0?style=flat-square)
+![AI](https://img.shields.io/badge/-Artificial%20Intelligence-6A1B9A?style=flat-square)
+![System Design](https://img.shields.io/badge/-System%20Design-B71C1C?style=flat-square)
+
+**📚 Currently Learning**
+
+![Spring Boot](https://img.shields.io/badge/-Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Microservices](https://img.shields.io/badge/-Microservices-FF6F00?style=flat-square)
+![DSA](https://img.shields.io/badge/-Data%20Structures%20%26%20Algorithms-455A64?style=flat-square)
 
 <br/>
 
