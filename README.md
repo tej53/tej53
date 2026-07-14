@@ -1,8 +1,8 @@
 <div align="center">
 
-# 👋 Hi, I'm **Yagnatejeswar Reddy**
+# Hi, I'm **Yagnatejeswar Reddy**
 
-### 🚀 Java Full Stack Developer | MERN Stack Developer | AI Enthusiast
+### Java Full Stack Developer | MERN Stack Developer | AI Enthusiast
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=25&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Java+%7C+Spring+Boot+%7C+MERN+Stack;Building+AI-Powered+Applications;Always+Learning+New+Technologies" />
 
@@ -30,7 +30,7 @@
 
 ---
 
-## 💫 About Me
+## About Me
 
 ```yaml
 Name: Yagnatejeswar Reddy
@@ -50,7 +50,7 @@ Current Focus:
 
 ---
 
-# 🛠️ Tech Stack
+## Tech Stack
 
 <div align="center">
 
@@ -78,21 +78,21 @@ Current Focus:
 
 ---
 
-# 🚀 Featured Projects
+## Featured Projects
 
 <table>
 <tr>
 <td width="50%">
 
-### 🤖 NexaBot
+### NexaBot
 
 AI-powered coding platform featuring:
 
-✅ Real-time code editor
-✅ Groq API Integration
-✅ AI Mock Interviews
-✅ Performance Analytics
-✅ Personalized Learning Paths
+* Real-time code editor
+* Groq API integration
+* AI mock interviews
+* Performance analytics
+* Personalized learning paths
 
 **Tech:** `React` `Node.js` `Express` `Firebase`
 
@@ -100,16 +100,16 @@ AI-powered coding platform featuring:
 
 <td width="50%">
 
-### 🍔 LocalEats
+### LocalEats
 
 Campus food ordering platform with:
 
-✅ Multi-vendor support
-✅ Food Search & Filters
-✅ Responsive UI
-✅ Real-time Ordering
+* Multi-vendor support
+* Food search and filters
+* Responsive UI
+* Real-time ordering
 
-**Tech:** `React` `Node.js` `MongoDB` `Tailwind`
+**Tech:** `React` `Node.js` `MongoDB` `Tailwind CSS`
 
 </td>
 </tr>
@@ -117,12 +117,12 @@ Campus food ordering platform with:
 <tr>
 <td colspan="2">
 
-### 🚗 Car Rental System
+### Car Rental System
 
-✅ Vehicle Booking System
-✅ Availability Management
-✅ Reservation Validation
-✅ REST API Architecture
+* Vehicle booking system
+* Availability management
+* Reservation validation
+* REST API architecture
 
 **Tech:** `React` `Node.js` `Express` `MongoDB`
 
@@ -132,7 +132,7 @@ Campus food ordering platform with:
 
 ---
 
-# 📊 GitHub Analytics
+## GitHub Analytics
 
 <div align="center">
 
@@ -146,34 +146,31 @@ Campus food ordering platform with:
 
 ---
 
-# 🏆 Achievements
+## Achievements
 
-🥇 Completed **AI & ML for Real-world Problem Solving** with **O Grade (90%+)**
-
-📜 Certified in:
-
-* Internet of Things
-* Computer Networking
-* Prompt Engineering
-* Hardware and Operating Systems
+* Completed AI & ML for Real-world Problem Solving with an O Grade (90%+)
+* Certified in Internet of Things
+* Certified in Computer Networking
+* Certified in Prompt Engineering
+* Certified in Hardware and Operating Systems
 
 ---
 
-# 🎯 2026 Goals
+## 2026 Goals
 
-🌱 Master Spring Boot & Microservices
-🌱 Become an Industry Ready Java Full Stack Developer
-🌱 Contribute to Open Source
-🌱 Solve 500+ DSA Problems
-🌱 Build Production Scale AI Applications
+* Master Spring Boot and Microservices
+* Become an industry-ready Java Full Stack Developer
+* Contribute to Open Source
+* Solve 500+ DSA Problems
+* Build production-scale AI applications
 
 ---
 
 <div align="center">
 
-## 💙 Thanks for visiting my profile!
+## Thanks for visiting my profile
 
-### ⭐ *"Building solutions one commit at a time."*
+### Building solutions one commit at a time.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=120&section=footer"/>
 
